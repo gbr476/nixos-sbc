@@ -398,13 +398,13 @@
       src = fetchFromGitHub {
         owner = "frank-w";
         repo = "BPI-Router-Linux";
-        # 6.18-main HEAD (rev pinned); Makefile VERSION=6.18 SUBLEVEL=23,
-        # defconfig CONFIG_LOCALVERSION="-bpi-r4" → kernelrelease 6.18.23-bpi-r4.
-        rev = "209592fa93923f30ad7eda7c96950b02a1f06cf7";
-        hash = "sha256-kVYnPiYsObILFPIkoahVCDcGIgtZPn4nqd4gQvJqy2c=";
+        # 6.18-main HEAD (rev pinned); Makefile VERSION=6.18 SUBLEVEL=66,
+        # defconfig CONFIG_LOCALVERSION="-bpi-r4" → kernelrelease 6.18.66-bpi-r4.
+        rev = "b23847e581b43c289ec555a73129b59625588cd5";
+        hash = "sha256-E/GNeqsWe72DwhBVXfo8Ye7h2Qyh32/NVq0WwU6XffI=";
       };
-      version = "6.18.23-bpi-r4";
-      modDirVersion = "6.18.23-bpi-r4";
+      version = "6.18.66-bpi-r4";
+      modDirVersion = "6.18.66-bpi-r4";
     };
 
     defconfig = "mt7988a_bpi-r4_defconfig";
